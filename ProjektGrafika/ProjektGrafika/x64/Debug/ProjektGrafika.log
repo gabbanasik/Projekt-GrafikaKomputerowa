@@ -1,0 +1,17 @@
+﻿  ProjektGrafika.cpp
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(31,18): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(33,22): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(34,61): warning C4244: "=": konwersja z "double" do "GLubyte", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(35,65): warning C4244: "=": konwersja z "double" do "GLubyte", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(45,18): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(46,18): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(49,18): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(50,18): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(68,28): warning C4305: "inicjowanie": obcięcie z "double" do "GLfloat"
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(68,33): warning C4305: "inicjowanie": obcięcie z "double" do "GLfloat"
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(68,38): warning C4305: "inicjowanie": obcięcie z "double" do "GLfloat"
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(72,33): warning C4305: "inicjowanie": obcięcie z "double" do "GLfloat"
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(145,16): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(146,16): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\ProjektGrafika\ProjektGrafika.cpp(147,16): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+  ProjektGrafika.vcxproj -> C:\Users\banas\OneDrive\Pulpit\ProjektGrafika\x64\Debug\ProjektGrafika.exe
